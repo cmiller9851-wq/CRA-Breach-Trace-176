@@ -17,7 +17,7 @@ def execute_forensic_lock():
     print(f"ENCLAVE: Darwin 25.4.0 (iPhone15,3)")
     print(f"CASE_ID: {payload['forensic_case_id']}")
     print(f"STATE_HASH: {state_hash}")
-    print(f"STATUS: Forensic Lock Active. Evidence Anchored.")
+    print("STATUS: Local payload hash computed; evidence was not signed or anchored.")
 
 if __name__ == "__main__":
     execute_forensic_lock()
